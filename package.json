@@ -1,0 +1,25 @@
+{
+  "name": "konkatsu-diagnosis-lp",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.0",
+    "playwright": "^1.60.0",
+    "sharp": "^0.35.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
